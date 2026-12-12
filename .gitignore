@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+*.log
+__pycache__/
+.pytest_cache/
+*.py[cod]
+backend/data/*.db*
+.env.production
